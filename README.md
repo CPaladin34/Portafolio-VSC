@@ -40,4 +40,4 @@ git push
 - Si deseas publicar una web estática con GitHub Pages, dime qué carpeta contiene los archivos estáticos y la configuro.
 
 **Contacto**
-- Autor: CPaladin34 — artfulraven34@gmail.com
+- Autor: Maria Ignacia Maldonado Pacheco — artfulraven34@gmail.com
